@@ -8,7 +8,10 @@ import numpy as np
 # Indeks 17 keypoint model COCO
 HIDUNG = 0
 BAHU_KIRI, BAHU_KANAN = 5, 6
+PINGGUL_KIRI, PINGGUL_KANAN = 11, 12
+LUTUT_KIRI, LUTUT_KANAN = 13, 14
 TANGAN_KIRI, TANGAN_KANAN = 9, 10
+
 
 NAMA_STATUS = ("menunduk", "bahu_miring", "tangan_naik")
 
