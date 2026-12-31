@@ -22,7 +22,7 @@ from src import (
 
 # ── Konstanta ────────────────────────────────────────────────────────────────
 BASE_DIR = Path(__file__).resolve().parent
-SUMBER_VIDEO = BASE_DIR / "data" / "sample_video.mp4"
+SUMBER_VIDEO = BASE_DIR / "data" / "vid_train1.mp4"
 SIMPAN_VIDEO = BASE_DIR / "output" / "hasil_tracking.mp4"
 SIMPAN_CSV = BASE_DIR / "output" / "hasil_tracking.csv"
 
