@@ -1,0 +1,9 @@
+opencv-python==4.9.0.80
+ultralytics==8.1.0        # Berisi model YOLO-pose
+faster-whisper==1.0.3     # Untuk speech-to-text yang cepat
+pyannote.audio==3.1.1     # Untuk speaker diarization
+psycopg2-binary==2.9.9    # Konektor PostgreSQL
+pygame==2.5.2             # Untuk audio notification
+fastapi==0.110.0          # Backend API
+uvicorn==0.27.0           # Server untuk FastAPI
+streamlit==1.31.0         # Dashboard UI

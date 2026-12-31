@@ -1,0 +1,22 @@
+# Python
+\__pycache__\
+*.py[cod]
+.venv/
+venv/
+
+
+# Rahasia / lingkungan
+.env
+*.key
+*.pem
+
+# Model & media besar
+*.pt
+*.onnx
+*.mp4
+*.avi
+
+# Editor / OS
+.zed/
+.DS_Store
+Thumbs.db
